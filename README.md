@@ -51,7 +51,7 @@ Chatbot académico que responde únicamente con el contenido de la clase. Desarr
 - Detección temprana de deserción escolar: notifica al docente por correo tras 15 días de inactividad.
 - Integración continua con GitHub Actions y reconocimiento por destacada participación (Universidad Autónoma de Nayarit).
 
-**Stack:** Java, Spring Boot, PostgreSQL, pgvector · [Ver aplicación](https://mentorbot-chi.vercel.app)
+**Stack:** TypeScript, Next.js, PostgreSQL, pgvector · [Ver aplicación](https://mentorbot-chi.vercel.app)
 
 ### NexaSaaS · API cloud multi-tenant para e-commerce
 
@@ -69,7 +69,7 @@ Proyecto en equipo. Plataforma que compara los avisos oficiales de cortes de agu
 
 - Arquitectura Limpia y Hexagonal, validada con ArchUnit.
 - Índice de Cumplimiento con MongoDB (consultas geoespaciales) y copia analítica sincronizada en PostgreSQL.
-- API documentada en OpenAPI (87 operaciones) y 6 workflows de CI.
+- API documentada en OpenAPI (91 operaciones) y 6 workflows de CI.
 
 **Stack:** Java 21, Spring Boot, MongoDB, PostgreSQL, Docker · [Ver repositorio](https://github.com/SebastianMontes-Dev/aguavigia-ctg-monitoreo-acueducto)
 
