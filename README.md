@@ -12,17 +12,13 @@
 - Ubicación: Cartagena de Indias, Colombia, con disponibilidad remota o híbrida.
 - Busca una práctica como Backend Junior, con aval de la universidad para iniciarla de inmediato.
 
-## Arquitectura y principios de diseño
+## Conocimientos
 
-El código se organiza para que el dominio no dependa de la infraestructura y para que esa separación pueda comprobarse con pruebas automáticas.
-
-| Enfoque | Aplicación |
-| --- | --- |
-| **Arquitectura Limpia y Hexagonal** | Backend de AguaVigía CTG estructurado en puertos y adaptadores, con las reglas de dependencia validadas con ArchUnit. |
-| **CQRS** | NexaSaaS separa escritura y consulta: PostgreSQL sincroniza con Elasticsearch de forma asíncrona mediante eventos de dominio. |
-| **Multi-tenancy** | NexaSaaS aísla los datos por inquilino con filtro por fila en Hibernate, verificado con pruebas de integración. |
-| **RAG con tolerancia a fallos** | MentorBot responde solo con el contenido de la clase y conmuta entre varios proveedores de LLM ante fallos. |
-| **POO y SOLID** | Base común de todos los proyectos: responsabilidades acotadas, dependencias hacia abstracciones y código fácil de probar. |
+- **Arquitectura:** Arquitectura Limpia, Hexagonal (puertos y adaptadores), CQRS, POO y principios SOLID.
+- **Backend:** APIs REST con Spring Boot, autenticación con Spring Security y JWT, multi-tenancy y documentación con OpenAPI.
+- **Datos:** modelado relacional y no relacional, migraciones con Flyway, consultas geoespaciales y búsqueda con Elasticsearch.
+- **IA aplicada:** RAG con embeddings y pgvector, con conmutación entre proveedores de LLM.
+- **Calidad:** pruebas unitarias y de integración (JUnit 5, Mockito, Testcontainers), reglas de arquitectura con ArchUnit e integración continua con GitHub Actions.
 
 ## Tecnologías
 
@@ -87,9 +83,3 @@ Proyecto en equipo. Plataforma que compara los avisos oficiales de cortes de agu
 
 <a href="https://www.linkedin.com/in/sebastianmontesolivera"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:sebastianmontesolivera@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" /></a>
-
-## Actividad en GitHub
-
-<p align="center">
-  <img src="./github-metrics.svg" alt="Calendario isométrico de contribuciones de Sebastian Montes" />
-</p>
