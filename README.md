@@ -1,89 +1,95 @@
-<h1 align="center">Hola, soy Sebastian Montes Olivera</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Desarrollador Backend Junior</strong> enfocado en Java, Spring Boot y APIs REST seguras, escalables y bien documentadas.
-</p>
+<img width="100%" alt="Sebastian Montes Olivera" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:0e7490&height=190&section=header&text=Sebastian%20Montes%20Olivera&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=Desarrollador%20Backend%20Junior%20%C2%B7%20Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20APIs%20REST&descAlignY=62&descSize=17" />
 
-<p align="center">
-  <a href="mailto:sebastianmontesolivera@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/sebastianmontesolivera">LinkedIn</a> ·
-  <a href="https://github.com/SebastianMontes-Dev">GitHub</a>
-</p>
+</div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Spring_Boot-3.x-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
+## Perfil profesional
 
----
+- Estudiante de quinto semestre de Tecnología en Desarrollo de Software en la Fundación Universitaria Tecnológico Comfenalco, con promedio acumulado superior a 4.2 / 5.0 y graduación prevista en junio de 2027.
+- Enfoque en desarrollo backend con Java y Spring Boot: diseño de APIs REST, autenticación con Spring Security y JWT, y modelado de bases de datos relacionales y no relacionales.
+- Aplicación de Arquitectura Limpia, Arquitectura Hexagonal y principios SOLID en proyectos académicos, de equipo y en producción.
+- Ubicación: Cartagena de Indias, Colombia, con disponibilidad remota o híbrida.
+- Busca una práctica como Backend Junior, con aval de la universidad para iniciarla de inmediato.
 
-## Sobre mi
+## Arquitectura y principios de diseño
 
-Soy desarrollador backend junior y estudiante de Tecnologia en Desarrollo de Software. Me gusta construir sistemas con una base tecnica solida: autenticacion JWT, control de acceso por roles, arquitectura en capas, principios SOLID, migraciones con Flyway, pruebas automatizadas y despliegues reproducibles con Docker.
+El código se organiza para que el dominio no dependa de la infraestructura y para que esa separación pueda comprobarse con pruebas automáticas.
 
-He trabajado en APIs REST con Spring Boot, PostgreSQL, MySQL y MongoDB, integrando busqueda, resiliencia, WebSockets, documentacion OpenAPI, CI/CD con GitHub Actions y patrones como Strategy, CQRS y multi-tenancy.
-
-Actualmente busco oportunidades Junior, Trainee o practicas donde pueda aportar construyendo backend limpio, mantenible y orientado a producto.
-
----
-
-## Stack principal
-
-| Area | Tecnologias |
+| Enfoque | Aplicación |
 | --- | --- |
-| Backend | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate |
-| Bases de datos | PostgreSQL, MySQL, MongoDB, Flyway |
-| APIs | REST, WebSocket/STOMP, Swagger/OpenAPI, Postman |
-| Testing y calidad | JUnit 5, Mockito, Testcontainers, GitHub Actions |
-| Infraestructura | Docker, Docker Compose, Maven, Gradle |
-| Conceptos | SOLID, arquitectura en capas, RBAC, JWT, concurrencia, validacion, excepciones centralizadas |
+| **Arquitectura Limpia y Hexagonal** | Backend de AguaVigía CTG estructurado en puertos y adaptadores, con las reglas de dependencia validadas con ArchUnit. |
+| **CQRS** | NexaSaaS separa escritura y consulta: PostgreSQL sincroniza con Elasticsearch de forma asíncrona mediante eventos de dominio. |
+| **Multi-tenancy** | NexaSaaS aísla los datos por inquilino con filtro por fila en Hibernate, verificado con pruebas de integración. |
+| **RAG con tolerancia a fallos** | MentorBot responde solo con el contenido de la clase y conmuta entre varios proveedores de LLM ante fallos. |
+| **POO y SOLID** | Base común de todos los proyectos: responsabilidades acotadas, dependencias hacia abstracciones y código fácil de probar. |
 
----
+## Tecnologías
+
+**Lenguaje y framework**
+
+<img src="https://skillicons.dev/icons?i=java,spring" alt="Java y Spring Boot" />
+
+**Persistencia**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" alt="PostgreSQL, MySQL, MongoDB y Redis" />
+
+**Calidad y entrega**
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,maven" alt="Docker, GitHub Actions y Maven" />
+
+**Herramientas**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman y Visual Studio Code" />
+
+Además: Spring Data JPA (Hibernate), Spring Security (JWT), Flyway, JUnit 5, Mockito, Testcontainers, Swagger/OpenAPI y Gradle.
 
 ## Proyectos destacados
 
-### NexaSaaS - API Cloud Multi-Tenant E-commerce
+### MentorBot · Plataforma educativa con IA en producción
 
-API backend para e-commerce B2B con arquitectura multi-tenant, aislamiento de datos por inquilino y busqueda optimizada.
+Chatbot académico que responde únicamente con el contenido de la clase. Desarrollado durante una pasantía de investigación del Programa Delfín (Instituto Tecnológico de Colima, México). Estuve a cargo del backend.
 
-**Lo mas relevante:**
+- Tutor virtual con arquitectura RAG: procesa el PDF de la clase, genera embeddings y responde con un LLM, con control de acceso por roles.
+- Despliegue en producción con PostgreSQL y pgvector, y un pool de LLM con conmutación ante fallos.
+- Detección temprana de deserción escolar: notifica al docente por correo tras 15 días de inactividad.
+- Integración continua con GitHub Actions y reconocimiento por destacada participación (Universidad Autónoma de Nayarit).
 
-- Multi-tenancy con `Hibernate @Filter` por fila, tenant resuelto en el servidor en cada request y pruebas de integracion que verifican el aislamiento entre tiendas.
-- CQRS con sincronizacion asincrona de PostgreSQL hacia Elasticsearch.
-- Integracion de pagos con Stripe usando Strategy para facilitar nuevas pasarelas.
-- Resiliencia con Resilience4j, Redis, Flyway, Docker y pruebas con JUnit, Mockito y Testcontainers.
+**Stack:** Java, Spring Boot, PostgreSQL, pgvector · [Ver aplicación](https://mentorbot-chi.vercel.app)
 
-**Stack:** Java 21, Spring Boot 3.4.4, PostgreSQL 16, Elasticsearch 8.18, Redis 7.2, Flyway, Resilience4j, Docker.
+### NexaSaaS · API cloud multi-tenant para e-commerce
 
-[Ver repositorio](https://github.com/SebastianMontes-Dev/nexasaas-multitenant-api)
+Proyecto personal con Arquitectura Hexagonal.
 
----
+- API REST multi-inquilino con aislamiento por fila y pruebas que lo verifican.
+- Búsqueda con CQRS y sincronización asíncrona hacia Elasticsearch mediante eventos de dominio.
+- Pagos con Stripe, carrito de compras en Redis y 18 migraciones con Flyway.
 
-## Experiencia destacada
+**Stack:** Java 21, Spring Boot, PostgreSQL, Redis, Docker · [Ver repositorio](https://github.com/SebastianMontes-Dev/nexasaas-multitenant-api)
 
-### Asistente Academico con IA Generativa - Pasantia de investigacion
+### AguaVigía CTG · Monitoreo del acueducto de Cartagena
 
-Desarrolle un tutor virtual educativo con arquitectura RAG sobre Next.js y MongoDB. El sistema procesa PDFs de clase, genera embeddings con Gemini y responde con base en el material cargado usando Groq y Llama 3.3 70B.
+Proyecto en equipo. Plataforma que compara los avisos oficiales de cortes de agua con los reportes de los vecinos. Participé en la mayor parte del backend.
 
-Tambien implemente un modulo de deteccion temprana de desercion escolar que identifica estudiantes inactivos y permite notificarles por correo, apoyando procesos de retencion academica.
+- Arquitectura Limpia y Hexagonal, validada con ArchUnit.
+- Índice de Cumplimiento con MongoDB (consultas geoespaciales) y copia analítica sincronizada en PostgreSQL.
+- API documentada en OpenAPI (87 operaciones) y 6 workflows de CI.
 
----
+**Stack:** Java 21, Spring Boot, MongoDB, PostgreSQL, Docker · [Ver repositorio](https://github.com/SebastianMontes-Dev/aguavigia-ctg-monitoreo-acueducto)
+
+## Formación y certificaciones
+
+- **Tecnología en Desarrollo de Software** · Fundación Universitaria Tecnológico Comfenalco, Cartagena (5.º semestre, graduación prevista en junio de 2027).
+- **Tecnólogo en Análisis y Desarrollo de Software** · SENA, modalidad virtual (diciembre de 2026 a diciembre de 2029, en curso).
+- **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** · octubre de 2025, vigente hasta 2027.
+
+## Contacto
+
+<a href="https://www.linkedin.com/in/sebastianmontesolivera"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sebastianmontesolivera@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo electrónico" /></a>
 
 ## Actividad en GitHub
 
-> Este calendario se genera con `lowlighter/metrics` y el plugin `isocalendar`.
-
 <p align="center">
-  <img src="./github-metrics.svg" alt="Calendario isometrico de commits de Sebastian Montes" />
+  <img src="./github-metrics.svg" alt="Calendario isométrico de contribuciones de Sebastian Montes" />
 </p>
-
----
-
-## En que estoy enfocado
-
-- Profundizar en backend con Java, Spring Boot y arquitecturas escalables.
-- Escribir APIs seguras, testeables y faciles de mantener.
-- Mejorar observabilidad, rendimiento y resiliencia en aplicaciones reales.
-- Seguir construyendo proyectos con criterio de producto y calidad profesional.
